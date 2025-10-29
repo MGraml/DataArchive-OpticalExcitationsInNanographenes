@@ -1,0 +1,21 @@
+# FHI-aims geometry.in file
+# Generated from XYZ file: /scratch/hpc-prf-metdyn/eprop2d2_Max/05_BSE_Manual_renew/14_aims_AC_gaussian_tight_settings/Geometries/Naphthalene.xyz
+
+atom	+1.24056	+2.49274	+0.00000	H
+atom	-1.24056	-2.49274	+0.00000	H
+atom	-1.24056	+2.49274	+0.00000	H
+atom	+1.24056	-2.49274	+0.00000	H
+atom	+3.37721	+1.24608	+0.00000	H
+atom	-3.37721	-1.24608	+0.00000	H
+atom	-3.37721	+1.24608	+0.00000	H
+atom	+3.37721	-1.24608	+0.00000	H
+atom	+0.00000	+0.71625	+0.00000	C
+atom	+0.00000	-0.71625	+0.00000	C
+atom	+1.24154	+1.40358	+0.00000	C
+atom	-1.24154	-1.40358	+0.00000	C
+atom	-1.24154	+1.40358	+0.00000	C
+atom	+1.24154	-1.40358	+0.00000	C
+atom	+2.43242	+0.70732	+0.00000	C
+atom	-2.43242	-0.70732	+0.00000	C
+atom	-2.43242	+0.70732	+0.00000	C
+atom	+2.43242	-0.70732	+0.00000	C

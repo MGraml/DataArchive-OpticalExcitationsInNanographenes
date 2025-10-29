@@ -1,0 +1,101 @@
+&GLOBAL
+    PROJECT Nanographene_TDDFT_BSE_on_red+geoopt_4
+    PRINT_LEVEL MEDIUM
+    RUN_TYPE ENERGY
+    EXTENDED_FFT_LENGTHS
+    ! TRACE
+&END GLOBAL
+&FORCE_EVAL
+  METHOD QS
+  &PROPERTIES
+    &TDDFPT                          ! input section for TDDFPT
+      KERNEL FULL                   
+      NSTATES 100                    
+      MAX_ITER   100                
+      CONVERGENCE [eV] 1.0e-7       
+      RKS_TRIPLETS F
+      EXCITON_DESCRIPTORS T      
+      DIRECTIONAL_EXCITON_DESCRIPTORS T       
+      &DIPOLE_MOMENTS
+        DIPOLE_FORM LENGTH
+      &END DIPOLE_MOMENTS         
+    &END TDDFPT
+  &END PROPERTIES
+  &DFT
+    BASIS_SET_FILE_NAME BASIS_ADMM_ae
+    BASIS_SET_FILE_NAME BASIS_cc_pVDZ
+    BASIS_SET_FILE_NAME BASIS_augMOLOPT
+    POTENTIAL_FILE_NAME POTENTIAL
+    WFN_RESTART_FILE_NAME Nanographene_SCF_preopt_preSCF_on_red+geoopt_4-RESTART.wfn
+    UKS F
+    MULTIPLICITY 1
+    &AUXILIARY_DENSITY_MATRIX_METHOD
+      ADMM_PURIFICATION_METHOD NONE
+    &END AUXILIARY_DENSITY_MATRIX_METHOD
+    &QS
+      METHOD GAPW
+      MIN_PAIR_LIST_RADIUS -1
+      EPS_DEFAULT 1.0E-15
+    &END QS
+    &POISSON
+      PERIODIC NONE
+      PSOLVER MULTIPOLE
+    &END
+    &MGRID
+      CUTOFF 600
+      REL_CUTOFF 60
+    &END MGRID
+    &SCF
+       SCF_GUESS RESTART
+       EPS_SCF 1e-7
+       MAX_SCF 50
+       CHOLESKY OFF
+       ADDED_MOS 100
+      &PRINT
+        &RESTART ON
+        &END
+      &END
+      &MIXING
+          METHOD BROYDEN_MIXING
+          ALPHA 0.5
+      &END
+    &END SCF
+	  &XC
+      &XC_FUNCTIONAL
+        &PBE
+          SCALE_X 0.0
+        &END PBE
+      &END XC_FUNCTIONAL
+      &HF
+		    FRACTION 1
+        &MEMORY
+          MAX_MEMORY 6000
+        &END MEMORY
+      &END HF
+    &END XC
+  &END DFT
+  &SUBSYS
+    &CELL
+      ABC 21.3  29.85 13.75
+      PERIODIC NONE
+    &END CELL
+    &KIND H
+      BASIS_SET ORB aug-cc-pVDZ
+    !  BASIS_SET RI_AUX PATTERN_BASIS_SET RI_AUX
+      BASIS_SET AUX_FIT admm-2
+      POTENTIAL ALL
+    &END KIND
+    &KIND C
+      BASIS_SET ORB aug-cc-pVDZ
+    !  BASIS_SET RI_AUX PATTERN_BASIS_SET RI_AUX
+      BASIS_SET AUX_FIT admm-2
+      POTENTIAL ALL
+    &END KIND
+    &TOPOLOGY
+        COORD_FILE_NAME Nanographene_4_red+geoopt.xyz
+        COORD_FILE_FORMAT xyz
+        &CENTER_COORDINATES
+        &END
+    &END TOPOLOGY
+  &END SUBSYS
+&END FORCE_EVAL

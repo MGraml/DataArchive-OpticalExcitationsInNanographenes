@@ -1,0 +1,16 @@
+# FHI-aims geometry.in file
+# Generated from XYZ file: /scratch/hpc-prf-metdyn/eprop2d2_Max/05_BSE_Manual_renew/14_aims_AC_gaussian_tight_settings/Geometries/Cytosine.xyz
+
+atom	-2.11486	-1.42968	+0.00000	H
+atom	-0.17397	-2.80619	+0.00000	H
+atom	+2.07323	-1.65802	+0.00000	H
+atom	+3.17524	+0.56434	+0.00000	H
+atom	+2.23520	+2.03364	+0.00000	H
+atom	-0.06078	-1.72615	+0.00000	C
+atom	+1.14488	-1.09947	+0.00000	C
+atom	+1.10705	+0.33819	+0.00000	C
+atom	-1.22757	+0.43036	+0.00000	C
+atom	-2.31511	+0.99827	+0.00000	O
+atom	+0.00000	+1.05813	+0.00000	N
+atom	-1.20118	-0.98915	+0.00000	N
+atom	+2.27897	+1.02419	+0.00000	N

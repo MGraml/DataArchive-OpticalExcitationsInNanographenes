@@ -1,0 +1,21 @@
+# FHI-aims geometry.in file
+# Generated from XYZ file: /scratch/hpc-prf-metdyn/eprop2d2_Max/05_BSE_Manual_renew/14_aims_AC_gaussian_tight_settings/Geometries/Octatetraene.xyz
+
+atom	+0.97133	+1.22014	+0.00000	H
+atom	-0.97133	-1.22014	+0.00000	H
+atom	-2.09809	+0.98472	+0.00000	H
+atom	+2.09809	-0.98472	+0.00000	H
+atom	-0.14688	+3.41851	+0.00000	H
+atom	+0.14688	-3.41851	+0.00000	H
+atom	-2.19347	+4.76609	+0.00000	H
+atom	+2.19347	-4.76609	+0.00000	H
+atom	-3.22570	+3.23050	+0.00000	H
+atom	+3.22570	-3.23050	+0.00000	H
+atom	+0.00000	+0.72150	+0.00000	C
+atom	+0.00000	-0.72150	+0.00000	C
+atom	+1.12502	-1.47952	+0.00000	C
+atom	-1.12502	+1.47952	+0.00000	C
+atom	+1.12108	-2.92881	+0.00000	C
+atom	-1.12108	+2.92881	+0.00000	C
+atom	+2.23739	-3.68228	+0.00000	C
+atom	-2.23739	+3.68228	+0.00000	C

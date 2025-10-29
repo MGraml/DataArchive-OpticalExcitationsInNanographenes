@@ -1,0 +1,13 @@
+# FHI-aims geometry.in file
+# Generated from XYZ file: /scratch/hpc-prf-metdyn/eprop2d2_Max/05_BSE_Manual_renew/14_aims_AC_gaussian_tight_settings/Geometries/Pyrazine.xyz
+
+atom	+0.00000	+2.06846	+1.25824	H
+atom	+0.00000	-2.06846	+1.25824	H
+atom	+0.00000	+2.06846	-1.25824	H
+atom	+0.00000	-2.06846	-1.25824	H
+atom	+0.00000	+1.13592	+0.69788	C
+atom	+0.00000	-1.13592	+0.69788	C
+atom	+0.00000	+1.13592	-0.69788	C
+atom	+0.00000	-1.13592	-0.69788	C
+atom	+0.00000	+0.00000	+1.41740	N
+atom	+0.00000	+0.00000	-1.41740	N

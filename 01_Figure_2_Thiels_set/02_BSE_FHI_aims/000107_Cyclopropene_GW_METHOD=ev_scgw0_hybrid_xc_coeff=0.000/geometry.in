@@ -1,0 +1,10 @@
+# FHI-aims geometry.in file
+# Generated from XYZ file: /scratch/hpc-prf-metdyn/eprop2d2_Max/05_BSE_Manual_renew/14_aims_AC_gaussian_tight_settings/Geometries/Cyclopropene.xyz
+
+atom	+0.91265	+0.00000	+1.45750	H
+atom	-0.91265	+0.00000	+1.45750	H
+atom	+0.00000	-1.58566	-1.03862	H
+atom	+0.00000	+1.58566	-1.03862	H
+atom	+0.00000	+0.00000	+0.85949	C
+atom	+0.00000	-0.65123	-0.49956	C
+atom	+0.00000	+0.65123	-0.49956	C

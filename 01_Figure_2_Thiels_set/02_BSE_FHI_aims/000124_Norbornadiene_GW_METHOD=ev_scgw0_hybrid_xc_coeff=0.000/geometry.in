@@ -1,0 +1,18 @@
+# FHI-aims geometry.in file
+# Generated from XYZ file: /scratch/hpc-prf-metdyn/eprop2d2_Max/05_BSE_Manual_renew/14_aims_AC_gaussian_tight_settings/Geometries/Norbornadiene.xyz
+
+atom	+0.90142	+0.00000	+1.96782	H
+atom	-0.90142	+0.00000	+1.96782	H
+atom	+0.00000	+2.15650	+0.61660	H
+atom	+0.00000	-2.15650	+0.61660	H
+atom	+1.92434	+1.34100	-1.02281	H
+atom	-1.92434	-1.34100	-1.02281	H
+atom	-1.92434	+1.34100	-1.02281	H
+atom	+1.92434	-1.34100	-1.02281	H
+atom	+0.00000	+0.00000	+1.34637	C
+atom	+0.00000	+1.11953	+0.27222	C
+atom	+0.00000	-1.11953	+0.27222	C
+atom	+1.23550	+0.67237	-0.51760	C
+atom	-1.23550	-0.67237	-0.51760	C
+atom	-1.23550	+0.67237	-0.51760	C
+atom	+1.23550	-0.67237	-0.51760	C

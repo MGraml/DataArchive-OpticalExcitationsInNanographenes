@@ -1,0 +1,13 @@
+# FHI-aims geometry.in file
+# Generated from XYZ file: /scratch/hpc-prf-metdyn/eprop2d2_Max/05_BSE_Manual_renew/14_aims_AC_gaussian_tight_settings/Geometries/Pyrrole.xyz
+
+atom	+0.00000	+2.11461	+0.77089	H
+atom	+0.00000	-2.11461	+0.77089	H
+atom	+0.00000	+1.35858	-1.85022	H
+atom	+0.00000	-1.35858	-1.85022	H
+atom	+0.00000	+0.00000	+2.13067	H
+atom	+0.00000	+1.12583	+0.33387	C
+atom	+0.00000	-1.12583	+0.33387	C
+atom	+0.00000	+0.70923	-0.98479	C
+atom	+0.00000	-0.70923	-0.98479	C
+atom	+0.00000	+0.00000	+1.11986	N

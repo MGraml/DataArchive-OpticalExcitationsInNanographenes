@@ -1,0 +1,18 @@
+# FHI-aims geometry.in file
+# Generated from XYZ file: /scratch/hpc-prf-metdyn/eprop2d2_Max/05_BSE_Manual_renew/14_aims_AC_gaussian_tight_settings/Geometries/Thymine.xyz
+
+atom	+0.21748	-2.67672	+0.00000	H
+atom	+2.05269	+0.92477	+0.00000	H
+atom	-1.94310	-1.70902	+0.00000	H
+atom	-3.36061	+0.30975	+0.00000	H
+atom	-2.61646	+1.66501	+0.87911	H
+atom	-2.61646	+1.66501	-0.87911	H
+atom	+1.35695	-0.99450	+0.00000	C
+atom	+0.00000	+1.12110	+0.00000	C
+atom	-1.21454	+0.30643	+0.00000	C
+atom	-1.08576	-1.04181	+0.00000	C
+atom	-2.52982	+1.02045	+0.00000	C
+atom	+2.44413	-1.55849	+0.00000	O
+atom	+0.02368	+2.35099	+0.00000	O
+atom	+0.14511	-1.66625	+0.00000	N
+atom	+1.19246	+0.38213	+0.00000	N

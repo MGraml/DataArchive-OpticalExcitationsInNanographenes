@@ -1,0 +1,9 @@
+# FHI-aims geometry.in file
+# Generated from XYZ file: /scratch/hpc-prf-metdyn/eprop2d2_Max/05_BSE_Manual_renew/14_aims_AC_gaussian_tight_settings/Geometries/Formamide.xyz
+
+atom	-0.92743	-0.60030	+0.00000	H
+atom	+1.07050	-1.78239	+0.00000	H
+atom	+2.02451	-0.32505	+0.00000	H
+atom	+0.00000	+0.00000	+0.00000	C
+atom	+0.00000	+1.22506	+0.00000	O
+atom	+1.11939	-0.77507	+0.00000	N

@@ -1,0 +1,18 @@
+# FHI-aims geometry.in file
+# Generated from XYZ file: /scratch/hpc-prf-metdyn/eprop2d2_Max/05_BSE_Manual_renew/14_aims_AC_gaussian_tight_settings/Geometries/Adenine.xyz
+
+atom	+0.97493	-3.07515	+0.00000	H
+atom	+2.13466	+2.07580	+0.00000	H
+atom	+3.31201	+0.77699	+0.00000	H
+atom	-3.05208	-0.33423	+0.00000	H
+atom	-2.71188	+2.20305	+0.00000	H
+atom	+0.66283	-2.03290	+0.00000	C
+atom	+1.35931	+0.17255	+0.00000	C
+atom	+0.00000	+0.54743	+0.00000	C
+atom	-0.92483	-0.50071	+0.00000	C
+atom	-1.90681	+1.47880	+0.00000	C
+atom	-0.65858	-1.81784	+0.00000	N
+atom	+1.67259	-1.13320	+0.00000	N
+atom	-2.15076	+0.12873	+0.00000	N
+atom	-0.61612	+1.78340	+0.00000	N
+atom	+2.35276	+1.09071	+0.00000	N

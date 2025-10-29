@@ -1,0 +1,15 @@
+# FHI-aims geometry.in file
+# Generated from XYZ file: /scratch/hpc-prf-metdyn/eprop2d2_Max/05_BSE_Manual_renew/14_aims_AC_gaussian_tight_settings/Geometries/Uracil.xyz
+
+atom	-2.02541	-1.51774	+0.00000	H
+atom	-0.02186	+1.99577	+0.00000	H
+atom	+2.18239	-1.60259	+0.00000	H
+atom	-0.02666	-2.79172	+0.00000	H
+atom	-1.23929	+0.35983	+0.00000	C
+atom	+1.27972	+0.39209	+0.00000	C
+atom	+1.24373	-1.06458	+0.00000	C
+atom	+0.05575	-1.70958	+0.00000	C
+atom	-2.30880	+0.95476	+0.00000	O
+atom	+2.28739	+1.09294	+0.00000	O
+atom	-1.13952	-1.02636	+0.00000	N
+atom	+0.00000	+0.97895	+0.00000	N

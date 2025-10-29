@@ -1,0 +1,15 @@
+# FHI-aims geometry.in file
+# Generated from XYZ file: /scratch/hpc-prf-metdyn/eprop2d2_Max/05_BSE_Manual_renew/14_aims_AC_gaussian_tight_settings/Geometries/Propanamide.xyz
+
+atom	+1.17189	-1.73465	+0.00000	H
+atom	+2.03651	-0.22553	+0.00000	H
+atom	-1.25674	-1.49237	+0.87720	H
+atom	-1.25674	-1.49237	-0.87720	H
+atom	-3.42094	-0.59042	+0.00000	H
+atom	-2.54431	+0.67854	-0.88021	H
+atom	-2.54431	+0.67854	+0.88021	H
+atom	+0.00000	+0.00000	+0.00000	C
+atom	-1.27273	-0.83322	+0.00000	C
+atom	-2.52338	+0.03379	+0.00000	C
+atom	+0.00000	+1.23037	+0.00000	O
+atom	+1.15910	-0.72641	+0.00000	N

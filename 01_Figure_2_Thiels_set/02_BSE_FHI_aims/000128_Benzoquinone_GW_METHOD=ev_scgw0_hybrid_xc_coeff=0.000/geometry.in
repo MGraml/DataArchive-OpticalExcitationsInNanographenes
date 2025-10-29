@@ -1,0 +1,15 @@
+# FHI-aims geometry.in file
+# Generated from XYZ file: /scratch/hpc-prf-metdyn/eprop2d2_Max/05_BSE_Manual_renew/14_aims_AC_gaussian_tight_settings/Geometries/Benzoquinone.xyz
+
+atom	+0.00000	+2.18297	+1.25929	H
+atom	+0.00000	-2.18297	+1.25929	H
+atom	+0.00000	+2.18297	-1.25929	H
+atom	+0.00000	-2.18297	-1.25929	H
+atom	+0.00000	+0.00000	+1.44108	C
+atom	+0.00000	+0.00000	-1.44108	C
+atom	+0.00000	+1.26664	+0.67458	C
+atom	+0.00000	-1.26664	+0.67458	C
+atom	+0.00000	+1.26664	-0.67458	C
+atom	+0.00000	-1.26664	-0.67458	C
+atom	+0.00000	+0.00000	+2.67852	O
+atom	+0.00000	+0.00000	-2.67852	O
