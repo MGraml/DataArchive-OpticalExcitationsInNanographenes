@@ -1,0 +1,2 @@
+Extracted from fit of data reported for Fig. 4 to quadratic function via scipy's curve_fit
+The energy \Omega^{(p)}(\mathcal{L^\text{(exp.)}} is extracted by using the length of 20nm given in Ref. 53.

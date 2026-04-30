@@ -1,0 +1,1 @@
+Extracted from reported output files using the attached python script

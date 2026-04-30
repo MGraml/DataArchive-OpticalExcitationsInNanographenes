@@ -1,0 +1,3 @@
+Visually extracted from output files in given subdirectories from respective lines, 
+e.g. in 00001_BSE_red+geoopt_nanographene_4_ENERGY_CUTOFF_VIRT_10: 
+ BSE| Last empty index (not MO index!)                                       204
